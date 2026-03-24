@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 15",
+      "price": 2000,
+      "author": "Apple",
+      "views": 100,
+      "category": 1
+    },
+    {
+      "id": 2,
+      "title": "Macbook Pro",
+      "price": 3000,
+      "author": "Apple",
+      "views": 200,
+      "category": 2
+    },
+    {
+      "title": "12",
+      "price": 0,
+      "id": 3
+    },
+    {
+      "title": "đâsads",
+      "price": 0,
+      "id": 4
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Điện thoại"
+    },
+    {
+      "id": 2,
+      "name": "Laptop"
+    },
+    {
+      "id": 3,
+      "name": "Phụ kiện"
+    }
+  ]
+}

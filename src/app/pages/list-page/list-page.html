@@ -1,0 +1,22 @@
+<a routerLink="/add">➕ Thêm</a>
+
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Price</th>
+    <th>Action</th>
+  </tr>
+
+  @for (p of products; track p.id) {
+    <tr>
+      <td>{{ p.id }}</td>
+      <td>{{ p.title }}</td>
+      <td>{{ p.price }}</td>
+      <td>
+        <button (click)="onDelete(p.id)">Xóa</button>
+        <a [routerLink]="['/edit', p.id]">Sửa</a>
+      </td>
+    </tr>
+  }
+</table>
