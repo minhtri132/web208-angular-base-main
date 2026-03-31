@@ -23,6 +23,9 @@ export class AddPage {
     this.addForm = this.fb.group({
       title: ['', Validators.required],
       price: [0, [Validators.required, Validators.min(1)]],
+      author: ['', Validators.required],
+      views: [0, [Validators.required, Validators.min(0)]],
+      category: ['', Validators.required],
     });
   }
 
@@ -32,6 +35,7 @@ export class AddPage {
     this.http.post(this.API, this.addForm.value).subscribe({
       next: () => {
         alert('Thêm thành công sản phẩm!');
+        this.router.navigate(['/products']);
       },
       error: () => alert('Lỗi ời'),
     });

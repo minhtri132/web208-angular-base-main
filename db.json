@@ -1,12 +1,12 @@
 {
   "products": [
     {
-      "id": 1,
       "title": "iPhone 15",
       "price": 2000,
       "author": "Apple",
-      "views": 100,
-      "category": 1
+      "views": 1000,
+      "category": 1,
+      "id": 1
     },
     {
       "id": 2,
@@ -17,28 +17,28 @@
       "category": 2
     },
     {
-      "title": "12",
-      "price": 0,
-      "id": 3
+      "title": "qưe",
+      "price": 12,
+      "author": "Nguyễn Văn E",
+      "views": 1,
+      "category": 123,
+      "id": 6
     },
     {
-      "title": "đâsads",
-      "price": 0,
-      "id": 4
-    }
-  ],
-  "categories": [
-    {
-      "id": 1,
-      "name": "Điện thoại"
+      "title": "qaaasssssss",
+      "price": 1223,
+      "author": "Nguyễn Văn L",
+      "views": 123123,
+      "category": 1,
+      "id": 7
     },
     {
-      "id": 2,
-      "name": "Laptop"
-    },
-    {
-      "id": 3,
-      "name": "Phụ kiện"
+      "title": "eiijijiiieioiieieieeieiei",
+      "price": 123,
+      "author": "Nguyễn Văn D",
+      "views": 2000,
+      "category": 1,
+      "id": 8
     }
   ]
 }

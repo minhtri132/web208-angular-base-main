@@ -1,3 +1,38 @@
-<div>
-  <h1>Cập nhật</h1>
+
+<div class="p-6">
+  <h1 class="text-2xl font-semibold mb-6">Cập nhật sản phẩm</h1>
+
+  <form class="space-y-6" (ngSubmit)="onSubmit()" [formGroup]="editForm">
+    <div>
+      <label htmlFor="title" class="block font-medium mb-1"> title </label>
+      <input type="text" id="title" formControlName="title"
+        class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+    <div>
+      <label htmlFor="price" class="block font-medium mb-1"> price </label>
+      <input type="number" id="price" formControlName="price"
+        class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+    <div>
+      <label htmlFor="author" class="block font-medium mb-1"> author </label>
+      <input type="text" id="author" formControlName="author"
+        class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+    <div>
+      <label htmlFor="views" class="block font-medium mb-1"> views </label>
+      <input type="number" id="views" formControlName="views"
+        class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+    <div>
+      <label htmlFor="category" class="block font-medium mb-1"> category </label>
+      <input type="number" id="category" formControlName="category"
+        class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+  
+
+
+    <button type="submit" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+      Submit
+    </button>
+  </form>
 </div>

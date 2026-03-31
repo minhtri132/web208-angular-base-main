@@ -1,0 +1,63 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #e6f2ff;
+}
+
+button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: darkred;
+}
+
+a {
+  margin-left: 10px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+a[routerLink="/add"] {
+  display: inline-block;
+  margin-bottom: 10px;
+  background-color: rgb(45, 103, 239);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+a[routerLink="/add"]:hover {
+  background-color: rgb(45, 103, 239);
+}

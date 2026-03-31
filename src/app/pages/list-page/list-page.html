@@ -5,6 +5,9 @@
     <th>ID</th>
     <th>Title</th>
     <th>Price</th>
+    <th>Author</th>
+    <th>Views</th>
+    <th>Category</th>
     <th>Action</th>
   </tr>
 
@@ -13,10 +16,13 @@
       <td>{{ p.id }}</td>
       <td>{{ p.title }}</td>
       <td>{{ p.price }}</td>
+      <td>{{ p.author }}</td>
+      <td>{{ p.views }}</td>
+      <td>{{ p.category }}</td>
       <td>
         <button (click)="onDelete(p.id)">Xóa</button>
         <a [routerLink]="['/edit', p.id]">Sửa</a>
-      </td>
+      </td> 
     </tr>
   }
 </table>

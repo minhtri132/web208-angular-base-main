@@ -5,7 +5,7 @@ import { HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'app-edit-page',
-  imports: [],
+  imports: [ReactiveFormsModule],
   templateUrl: './edit-page.html',
   styleUrl: './edit-page.css',
   standalone: true
@@ -22,8 +22,11 @@ export class EditPage {
     private http: HttpClient
   ) {
     this.editForm = this.fb.group({
-      name: ['', Validators.required],
-      price: [0, Validators.required, Validators.min(1)],
+      title: ['', Validators.required],
+      price: [0, [Validators.required, Validators.min(1)]],
+      author: ['', Validators.required],
+      views: [0, [Validators.required, Validators.min(0)]],
+      category: ['', Validators.required],
     });
   }
 
